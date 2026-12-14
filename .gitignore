@@ -1,0 +1,9 @@
+# 本地预览、测试和浏览器缓存，不要上传
+.preview/
+node_modules/
+tools/__pycache__/
+
+# system junk
+.DS_Store
+Thumbs.db
+desktop.ini
